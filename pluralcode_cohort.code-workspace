@@ -1,0 +1,43 @@
+{
+	"folders": [
+		{
+			"path": "../CreditRisk"
+		},
+		{
+			"path": "../Traffic signs"
+		},
+		{
+			"path": "../FaceDetection"
+		},
+		{
+			"path": "../Chatbot"
+		},
+		{
+			"path": "../Data Cleaning"
+		},
+		{
+			"path": "../For student"
+		},
+		{
+			"path": "../Onyinye"
+		},
+		{
+			"path": "../DataCleaning_"
+		},
+		{
+			"path": "../PROJECT"
+		},
+		{
+			"path": "../The_Incubator"
+		},
+		{
+			"path": "../Cohort4"
+		},
+		{
+			"path": "../Titanic_prediction"
+		},
+		{
+			"path": "."
+		}
+	]
+}
